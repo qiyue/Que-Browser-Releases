@@ -23,7 +23,7 @@
 | [产品使用说明书](./docs/Que-Browser-产品使用说明书.pdf) | 23 页 A4 完整手册：安装、界面总览、空间 / 标签 / 分屏、地址栏与 Spotlight、阅读视图与转送 Reader、Que AI、知识工作流、浏览记忆、任务卡与技能、页面 Agent 与 Watchers、MCP 桥与 que 命令行、Shields、同步、密码库、设置与 FAQ；附录 D 详解 v2.8 书签 / 密码 CSV 导入、三步引导、Agent 接管浮层与压缩快照；附录 E 详解 v2.9.0 Agent Space 观察台、低 token 增量快照与双端单一 E2EE 规范内核 |
 | [宣传文案](./docs/Que-Browser-宣传文案.pdf) | 4 屏竖版宣传海报（1080×1350） |
 
-> 文档随版本同步更新；当前对应 Que 浏览器 v2.9.3。
+> 文档随版本同步更新；当前对应 Que 浏览器 v2.10.0。
 
 ## 未签名安装包提示
 
